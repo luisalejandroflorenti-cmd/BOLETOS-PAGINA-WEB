@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boletos Mundial 2026</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#003366;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#218838;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>⚽ Venta de Boletos Mundial 2026</h1>
+    <p>Reserva tus entradas para los mejores partidos</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Partidos</a>
+    <a href="#">Boletos</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Partidos Disponibles</h2>
+
+        <p><strong>México vs Brasil</strong> - $150</p>
+        <button>Comprar</button>
+
+        <p><strong>Argentina vs Francia</strong> - $180</p>
+        <button>Comprar</button>
+
+        <p><strong>España vs Alemania</strong> - $170</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="card">
+        <h2>Formulario de Compra</h2>
+
+        <form>
+            <label>Nombre Completo</label>
+            <input type="text" placeholder="Ingrese su nombre">
+
+            <label>Correo Electrónico</label>
+            <input type="email" placeholder="Ingrese su correo">
+
+            <label>Partido</label>
+            <select>
+                <option>México vs Brasil</option>
+                <option>Argentina vs Francia</option>
+                <option>España vs Alemania</option>
+            </select>
+
+            <label>Cantidad de Boletos</label>
+            <input type="number" min="1" max="10">
+
+            <button type="submit">Confirmar Compra</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Venta de Boletos Mundial - Sitio de demostración</p>
+</footer>
+
+</body>
+</html>
